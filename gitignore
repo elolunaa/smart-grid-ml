@@ -1,0 +1,29 @@
+# Entornos virtuales
+venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Resultados generados (no se versionan datos grandes)
+results/data/*.csv
+results/models/*.pkl
+results/models/*.joblib
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
